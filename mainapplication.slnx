@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="mainapplication/mainapplication.csproj" />
+  <Project Path="oops/oops.csproj" Id="4677c43a-d19d-4a98-a840-c0430cbd76b1" />
+</Solution>
